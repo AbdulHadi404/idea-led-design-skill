@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halfpast finds the half hour when everybody is free</title>
+<meta name="description" content="For people who work together and can't find a time. Halfpast looks through your team's calendars, and asks somebody to move one thing if nobody is free at the same time.">
+<link rel="icon" href="pictures/mark.svg" type="image/svg+xml">
+<link rel="preload" href="type/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="page.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="wide">
+  <a class="logo" href="./" aria-label="Halfpast, home"><img src="pictures/mark.svg" alt="" width="26" height="26">Halfpast</a>
+  <nav aria-label="Page"><a href="#try">Try it</a><a href="#price">Price</a></nav>
+</header>
+
+<main id="main">
+<section class="opening" aria-labelledby="h-open">
+  <div class="wide">
+    <h1 id="h-open">Find the half hour when everybody is free</h1>
+    <p class="lead">Halfpast looks through the calendars of your team. When there is no such time, it finds one entry that can move and asks the person it belongs to.</p>
+  </div>
+  <div class="strip">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><g transform="translate(100 100)"><!--row--><path transform="translate(-848)" class="free" d="M848 -100a100 100 0 0 0 0 200zM2846 -100a100 100 0 0 1 0 200z"/><path transform="translate(-848)" class="one" d="M0 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM212 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM424 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM636 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM848 -100a100 100 0 0 1 0 200zM1786 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1998 -100a100 100 0 0 1 0 200zM3270 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200z"/><path transform="translate(-848)" class="one" d="M0 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM636 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM848 -100a100 100 0 0 1 0 200zM1060 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1272 -100a100 100 0 0 0 0 200zM1484 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1786 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1998 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2210 -100a100 100 0 0 1 0 200zM2422 -100a100 100 0 0 0 0 200z"/><path transform="translate(-848)" class="one" d="M0 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM212 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM424 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM636 -100a100 100 0 0 0 0 200zM848 -100a100 100 0 0 1 0 200zM1060 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1272 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1786 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1998 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2210 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2422 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2634 -100a100 100 0 0 1 0 200zM2846 -100a100 100 0 0 0 0 200zM3058 -100a100 100 0 0 1 0 200z"/><path transform="translate(-848)" class="one" d="M0 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM424 -100a100 100 0 0 0 0 200zM636 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM848 -100a100 100 0 0 1 0 200zM1060 -100a100 100 0 0 0 0 200zM1272 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1484 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1786 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1998 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2210 -100a100 100 0 0 0 0 200zM2422 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2634 -100a100 100 0 0 1 0 200z"/><path transform="translate(-848)" class="one" d="M0 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM212 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM636 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM848 -100a100 100 0 0 1 0 200zM1272 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1484 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM1786 -100a100 100 0 0 0 0 200zM1998 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2210 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2422 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM2634 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200zM3058 -100a100 100 0 0 0 0 200zM3270 -100a100 100 0 0 1 0 200a100 100 0 0 1 0-200z"/><path transform="translate(-848)" class="all" d="M0 -100a100 100 0 0 1 0 200zM0 -100a100 100 0 0 0 0 200zM636 -100a100 100 0 0 0 0 200zM848 -100a100 100 0 0 1 0 200zM1786 -100a100 100 0 0 0 0 200zM1998 -100a100 100 0 0 1 0 200z"/><g transform="translate(-848)" class="hours"><text x="0" y="-113">9:00</text><text x="212" y="-113">10:00</text><text x="424" y="-113">11:00</text><text x="636" y="-113">12:00</text><text x="848" y="-113">13:00</text><text x="1060" y="-113">14:00</text><text x="1272" y="-113">15:00</text><text x="1484" y="-113">16:00</text><text x="1786" y="-113">9:00</text><text x="1998" y="-113">10:00</text><text x="2210" y="-113">11:00</text><text x="2422" y="-113">12:00</text><text x="2634" y="-113">13:00</text><text x="2846" y="-113">14:00</text><text x="3058" y="-113">15:00</text><text x="3270" y="-113">16:00</text></g><!--/row--></g></svg>
+    <a class="button" href="https://app.halfpast.example/start">Start free</a>
+  </div>
+  <div class="wide when">
+    <p role="status"><strong id="when"></strong> <span>Everybody is free</span></p>
+    <div class="steps">
+      <button type="button" class="plain" id="earlier"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4 6 10l6 6"/></svg>Earlier</button>
+      <button type="button" class="plain" id="later">Later<svg viewBox="0 0 20 20" aria-hidden="true"><path d="m8 4 6 6-6 6"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="wide try" id="try" aria-labelledby="h-try">
+  <h2 id="h-try">Five people, one hour</h2>
+  <div class="app" id="app"><!--app--><div class="seen"><div class="grid" aria-hidden="true"><span class="t" style="grid-area:1/2/auto/span 2">9:00</span><span class="t" style="grid-area:1/4/auto/span 2">10:00</span><span class="t" style="grid-area:1/6/auto/span 2">11:00</span><span class="t" style="grid-area:1/8/auto/span 2">12:00</span><span class="t" style="grid-area:1/10/auto/span 2">13:00</span><span class="t" style="grid-area:1/12/auto/span 2">14:00</span><span class="t" style="grid-area:1/14/auto/span 2">15:00</span><span class="t" style="grid-area:1/16/auto/span 2">16:00</span><span class="n" style="grid-area:2/1">Ines</span><i style="grid-area:2/2/auto/span 1"></i><i style="grid-area:2/3/auto/span 1"></i><i style="grid-area:2/4/auto/span 1"></i><i style="grid-area:2/5/auto/span 1"></i><i style="grid-area:2/6/auto/span 1"></i><i style="grid-area:2/7/auto/span 1"></i><i style="grid-area:2/8/auto/span 1"></i><i style="grid-area:2/9/auto/span 1"></i><i style="grid-area:2/10/auto/span 1"></i><i style="grid-area:2/11/auto/span 1"></i><i style="grid-area:2/12/auto/span 1"></i><i style="grid-area:2/13/auto/span 1"></i><i style="grid-area:2/14/auto/span 1"></i><i style="grid-area:2/15/auto/span 1"></i><i style="grid-area:2/16/auto/span 1"></i><i style="grid-area:2/17/auto/span 1"></i><b class="b" data-id="ines-1-0" style="grid-area:2/2/auto/span 3"></b><b class="m" data-id="ines-1-14" style="grid-area:2/16/auto/span 2"></b><b class="f" style="grid-area:2/11/auto/span 2"></b><span class="n" style="grid-area:3/1">Tom</span><i style="grid-area:3/2/auto/span 1"></i><i style="grid-area:3/3/auto/span 1"></i><i style="grid-area:3/4/auto/span 1"></i><i style="grid-area:3/5/auto/span 1"></i><i style="grid-area:3/6/auto/span 1"></i><i style="grid-area:3/7/auto/span 1"></i><i style="grid-area:3/8/auto/span 1"></i><i style="grid-area:3/9/auto/span 1"></i><i style="grid-area:3/10/auto/span 1"></i><i style="grid-area:3/11/auto/span 1"></i><i style="grid-area:3/12/auto/span 1"></i><i style="grid-area:3/13/auto/span 1"></i><i style="grid-area:3/14/auto/span 1"></i><i style="grid-area:3/15/auto/span 1"></i><i style="grid-area:3/16/auto/span 1"></i><i style="grid-area:3/17/auto/span 1"></i><b class="b" data-id="tom-1-0" style="grid-area:3/2/auto/span 1"></b><b class="b" data-id="tom-1-1" style="grid-area:3/3/auto/span 4"></b><b class="b" data-id="tom-1-7" style="grid-area:3/9/auto/span 1"></b><b class="f" style="grid-area:3/11/auto/span 2"></b><span class="n" style="grid-area:4/1">Yara</span><i style="grid-area:4/2/auto/span 1"></i><i style="grid-area:4/3/auto/span 1"></i><i style="grid-area:4/4/auto/span 1"></i><i style="grid-area:4/5/auto/span 1"></i><i style="grid-area:4/6/auto/span 1"></i><i style="grid-area:4/7/auto/span 1"></i><i style="grid-area:4/8/auto/span 1"></i><i style="grid-area:4/9/auto/span 1"></i><i style="grid-area:4/10/auto/span 1"></i><i style="grid-area:4/11/auto/span 1"></i><i style="grid-area:4/12/auto/span 1"></i><i style="grid-area:4/13/auto/span 1"></i><i style="grid-area:4/14/auto/span 1"></i><i style="grid-area:4/15/auto/span 1"></i><i style="grid-area:4/16/auto/span 1"></i><i style="grid-area:4/17/auto/span 1"></i><b class="b" style="grid-area:4/2/auto/span 1"></b><b class="b" data-id="yara-1-1" style="grid-area:4/3/auto/span 3"></b><b class="b" data-id="yara-1-4" style="grid-area:4/6/auto/span 1"></b><b class="b" data-id="yara-1-5" style="grid-area:4/7/auto/span 4"></b><b class="m" data-id="yara-1-11" style="grid-area:4/13/auto/span 2"></b><b class="f" style="grid-area:4/11/auto/span 2"></b><span class="n" style="grid-area:5/1">Felix</span><i style="grid-area:5/2/auto/span 1"></i><i style="grid-area:5/3/auto/span 1"></i><i style="grid-area:5/4/auto/span 1"></i><i style="grid-area:5/5/auto/span 1"></i><i style="grid-area:5/6/auto/span 1"></i><i style="grid-area:5/7/auto/span 1"></i><i style="grid-area:5/8/auto/span 1"></i><i style="grid-area:5/9/auto/span 1"></i><i style="grid-area:5/10/auto/span 1"></i><i style="grid-area:5/11/auto/span 1"></i><i style="grid-area:5/12/auto/span 1"></i><i style="grid-area:5/13/auto/span 1"></i><i style="grid-area:5/14/auto/span 1"></i><i style="grid-area:5/15/auto/span 1"></i><i style="grid-area:5/16/auto/span 1"></i><i style="grid-area:5/17/auto/span 1"></i><b class="b" data-id="felix-1-0" style="grid-area:5/2/auto/span 4"></b><b class="b" data-id="felix-1-5" style="grid-area:5/7/auto/span 4"></b><b class="f" style="grid-area:5/11/auto/span 2"></b><span class="n" style="grid-area:6/1">Noor</span><i style="grid-area:6/2/auto/span 1"></i><i style="grid-area:6/3/auto/span 1"></i><i style="grid-area:6/4/auto/span 1"></i><i style="grid-area:6/5/auto/span 1"></i><i style="grid-area:6/6/auto/span 1"></i><i style="grid-area:6/7/auto/span 1"></i><i style="grid-area:6/8/auto/span 1"></i><i style="grid-area:6/9/auto/span 1"></i><i style="grid-area:6/10/auto/span 1"></i><i style="grid-area:6/11/auto/span 1"></i><i style="grid-area:6/12/auto/span 1"></i><i style="grid-area:6/13/auto/span 1"></i><i style="grid-area:6/14/auto/span 1"></i><i style="grid-area:6/15/auto/span 1"></i><i style="grid-area:6/16/auto/span 1"></i><i style="grid-area:6/17/auto/span 1"></i><b class="b" style="grid-area:6/15/auto/span 3"></b><b class="b" data-id="noor-1-1" style="grid-area:6/3/auto/span 2"></b><b class="b" data-id="noor-1-3" style="grid-area:6/5/auto/span 4"></b><b class="b" data-id="noor-1-7" style="grid-area:6/9/auto/span 2"></b><b class="m" data-id="noor-1-9" style="grid-area:6/13/auto/span 1"></b><b class="f" style="grid-area:6/11/auto/span 2"></b></div><ul class="key"><li><b class="b"></b>Busy</li><li><b class="m"></b>Can move</li><li><b class="f"></b>Everybody is free</li></ul><div class="panel"><div class="result"><p><strong>13:30 to 14:30</strong> <span>Everybody is free</span></p></div></div></div><!--/app--></div>
+</section>
+
+<section class="wide answer" aria-labelledby="h-answer">
+  <div>
+    <h2 id="h-answer">So is it like a booking page?</h2>
+    <p class="lead">No. A booking page is for people outside who want some of your time. Halfpast is for people who work together and can’t find a time.</p>
+    <p class="lead">Around 40 teams use it today.</p>
+  </div>
+  <dl>
+    <div><dt>Calendars</dt><dd>Google Calendar and Outlook. Apple Calendar isn’t supported yet.</dd></div>
+    <div><dt>What others see</dt><dd><em>Busy</em> or <em>Can move</em>, never what the entry is called.</dd></div>
+    <div><dt>Moving an entry</dt><dd>You decide which of yours can move. Nothing is moved before you have said yes.</dd></div>
+    <div><dt>Working hours</dt><dd>Everybody sets their own, and can keep 12:00 to 13:00 free for lunch.</dd></div>
+    <div><dt>On the phone</dt><dd>The website works on one. There is no app.</dd></div>
+  </dl>
+</section>
+
+<section class="wide price" id="price" aria-labelledby="h-price">
+  <h2 id="h-price">Price</h2>
+  <div class="prices">
+    <p><strong>Free</strong> <span>for teams of up to 3</span></p>
+    <p><strong>6 euros</strong> <span>per person and month after that</span></p>
+  </div>
+  <p>You don’t need a card to start.</p>
+</section>
+
+<section class="end" aria-labelledby="h-end">
+  <div class="wide">
+    <div class="words">
+      <h2 id="h-end">Two calendars are enough to start</h2>
+      <p class="lead">Connect yours and invite a colleague. As soon as theirs is in too, Halfpast can find your first time.</p>
+    </div>
+    <div class="table">
+      <div class="days" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+      <!--sheets--><div class="sheets"><div class="mine"><svg viewBox="0 0 640 360" aria-hidden="true"><path fill-rule="evenodd" d="M10 0H630a10 10 0 0 1 10 10V350a10 10 0 0 1-10 10H10a10 10 0 0 1-10-10V10a10 10 0 0 1 10-10zM12 7h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM172 7h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM452 7h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM52 79h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM252 79h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM532 79h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM92 151h136a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-136a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM372 151h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM572 151h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM12 223h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM332 223h136a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-136a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM132 295h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM292 295h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM492 295h136a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-136a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7z"/></svg></div><div class="theirs"><svg viewBox="0 0 640 360" aria-hidden="true"><path fill-rule="evenodd" d="M10 0H630a10 10 0 0 1 10 10V350a10 10 0 0 1-10 10H10a10 10 0 0 1-10-10V10a10 10 0 0 1 10-10zM92 7h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM332 7h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM452 7h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM132 79h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM372 79h136a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-136a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM92 151h136a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-136a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM292 151h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM492 151h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM172 223h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM532 223h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM12 295h56a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-56a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM292 295h96a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-96a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7zM452 295h16a7 7 0 0 1 7 7v44a7 7 0 0 1-7 7h-16a7 7 0 0 1-7-7v-44a7 7 0 0 1 7-7z"/></svg></div></div><!--/sheets-->
+      <a class="button" href="https://app.halfpast.example/start">Start free</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wide"><p>© Halfpast</p></footer>
+</body>
+</html>

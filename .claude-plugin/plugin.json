@@ -1,0 +1,13 @@
+{
+  "name": "idea-led-design",
+  "description": "Design a website or landing page around one idea that already belongs to the company: the logo becomes a picture with the main button inside it, visitors try a small working version of the product, the last section shows what pressing the button does, and the rest stays quiet. With a script that measures whether the page rests, stays silent, keeps its height and works for everybody.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abdul Hadi",
+    "url": "https://github.com/AbdulHadi404"
+  },
+  "homepage": "https://github.com/AbdulHadi404/idea-led-design-skill",
+  "repository": "https://github.com/AbdulHadi404/idea-led-design-skill",
+  "license": "MIT",
+  "keywords": ["design", "website", "landing-page", "hero", "art-direction", "concept", "interactive", "product-demo", "motion", "accessibility"]
+}

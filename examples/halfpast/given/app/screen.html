@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Halfpast: Find a time</title>
+<style>
+@font-face{font-family:Inter;src:url(../brand/Inter.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box;margin:0}body{font:15px/1.5 Inter,sans-serif;color:#3D4963;background:#fff}
+header{display:flex;align-items:center;gap:8px;height:56px;padding:0 24px;border-bottom:1px solid #DCE1EA;color:#14213D;font-weight:650;font-size:18px;letter-spacing:-.03em}header img{width:22px}
+main{display:grid;grid-template-columns:280px 1fr;min-height:calc(100vh - 56px)}aside{padding:24px;border-right:1px solid #DCE1EA}
+h2{font-size:15px;font-weight:600;color:#14213D;margin:0 0 10px}.set+.set{margin-top:26px}
+.who label{display:flex;gap:10px;align-items:center;height:34px}.who input{accent-color:#14213D;width:16px;height:16px}
+.long{display:flex;border:1px solid #14213D;border-radius:8px;overflow:hidden}.long span{flex:1;text-align:center;padding:7px 0}.long .on{background:#14213D;color:#fff}
+.go{display:block;width:100%;height:42px;margin-top:26px;border:0;border-radius:8px;background:#14213D;color:#fff;font:600 15px Inter}
+section{padding:24px}.day{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}.day b{color:#14213D;font-size:20px;font-weight:650;letter-spacing:-.02em}
+.grid{display:grid;grid-template-columns:76px repeat(16,1fr);row-gap:6px}.grid i{height:38px;border-left:1px solid #DCE1EA}.grid i:nth-child(17n+1){border:0}
+.t{font-size:12px;color:#5C6880}.n{align-self:center;color:#14213D}.b{background:#E6EAF1;border-radius:5px;margin:0 1px}.m{border:1.5px dashed #5C6880;border-radius:5px;margin:0 1px;font-size:12px;color:#5C6880;display:grid;place-items:center}
+.f{background:#FFC43D;border-radius:5px;margin:0 1px}
+.found{display:flex;align-items:center;gap:16px;margin-top:24px;padding-top:20px;border-top:1px solid #DCE1EA}.found b{color:#14213D;font-size:18px}.found button{height:38px;padding:0 18px;border:0;border-radius:8px;background:#14213D;color:#fff;font:600 15px Inter}
+</style></head><body>
+<header><img src="../brand/mark.svg" alt="">Halfpast</header>
+<main><aside>
+<div class="set who"><h2>Who has to be there?</h2><label><input type="checkbox" checked>Ines</label><label><input type="checkbox" checked>Tom</label><label><input type="checkbox" checked>Yara</label><label><input type="checkbox" checked>Felix</label><label><input type="checkbox">Noor</label></div>
+<div class="set"><h2>How long?</h2><div class="long"><span>30 min</span><span class="on">60 min</span><span>90 min</span></div></div>
+<button class="go">Find a time</button></aside>
+<section><div class="day"><b>Thursday</b><span>Next ten working days</span></div>
+<div class="grid" id="g"></div>
+<div class="found"><b>Thu 14:00 to 15:00</b><span>Everybody is free</span><button>Book it</button></div></section></main>
+<script>
+const g=document.querySelector('#g');const add=(c,col,row,span=1,text='')=>{const e=document.createElement('div');e.className=c;e.style.gridColumn=`${col}/span ${span}`;e.style.gridRow=row;e.textContent=text;g.append(e)};
+for(let h=0;h<8;h++)add('t',2+h*2,1,2,`${9+h}:00`);
+[['Ines',[0,3],[5,2],[12,4]],['Tom',[2,4],[7,2]],['Yara',[0,2],[4,3],[13,2]],['Felix',[1,2],[6,3],[14,2]]].forEach(([n,...b],r)=>{add('n',1,r+2,1,n);for(let i=0;i<16;i++){const c=document.createElement('i');c.style.gridColumn=2+i;c.style.gridRow=r+2;g.append(c)}b.forEach(([a,s])=>add('b',2+a,r+2,s));add('f',12,r+2,0||2)});
+add('m',12-3,5+0,2,'');
+</script></body></html>

@@ -1,0 +1,20 @@
+{
+  "name": "idea-led-design-skill",
+  "owner": {
+    "name": "Abdul Hadi",
+    "url": "https://github.com/AbdulHadi404"
+  },
+  "metadata": {
+    "description": "Claude Code skill for websites built round one idea that belongs to the company.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "idea-led-design",
+      "source": "./",
+      "description": "Find the idea in the mark, the product and the button; draw it, let visitors try the product, keep the rest quiet, and prove that it works for everybody.",
+      "version": "1.0.0",
+      "keywords": ["design", "website", "landing-page", "art-direction", "interactive", "product-demo"]
+    }
+  ]
+}

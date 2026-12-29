@@ -1,0 +1,7 @@
+node_modules
+/skills/idea-led-design/pictures/
+/pictures/
+*.log
+.DS_Store
+.env
+.env.*

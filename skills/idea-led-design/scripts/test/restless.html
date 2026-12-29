@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Quotes that change by themselves</title>
+<style>* { margin: 0; } body { font: 1.0625rem/1.6 system-ui, sans-serif; } main { padding: 2rem; } h1 { font-size: 3rem; }</style>
+</head>
+<body>
+<main><h1>What people say</h1><p id="news">The first of three</p></main>
+<script>
+  // it stands still for two seconds at a time, so one look isn't enough
+  const all = ['The first of three', 'The second, which is longer', 'The third'];
+  let i = 0;
+  setInterval(() => (document.querySelector('#news').textContent = all[++i % 3]), 2000);
+</script>
+</body>
+</html>

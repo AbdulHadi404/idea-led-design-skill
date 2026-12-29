@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Everything wrong at once</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #fff; color: #222; font: 17px/1.6 system-ui, sans-serif; }
+  section { padding: 60px 20px; min-height: 760px; }
+  .reveal { opacity: 0; } .reveal.in { opacity: 1; }
+  .blob { width: 300px; height: 300px; border-radius: 50%; background: #c7502f; animation: float 3s ease-in-out infinite alternate; }
+  @keyframes float { to { transform: translateY(40px); } }
+  .wide { width: 1700px; height: 20px; background: #ddd; }
+  .pale { color: #bbb; }
+  .pic { position: relative; width: 320px; height: 220px; }
+  .pic svg { width: 320px; height: 220px; }
+  .pic button { position: absolute; left: 100px; top: 90px; outline: none; border: 0; background: #222; color: #fff; padding: 10px 20px; }
+  .pic .seen:focus-visible { outline: 3px solid #c7502f; }
+  .far { visibility: hidden; } .far.near { visibility: visible; }
+  .frame { height: 60px; overflow: hidden; border: 1px solid #999; }
+  .middle { display: none; } @media (min-width: 700px) and (max-width: 800px) { .middle { display: block; width: 900px; height: 10px; background: #999; } }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1 class="reveal">Words that wait for a script</h1>
+    <div class="pic"><svg viewBox="0 0 320 220" aria-hidden="true"><rect class="r" width="320" height="220" fill="#eee"/><circle cx="60" cy="110" r="40" fill="#456"/></svg><button type="button">Press</button></div>
+    <p class="pale">Too pale to read.</p>
+  </section>
+  <section><div class="blob"></div><div class="wide"></div><div class="middle"></div></section>
+  <section><button type="button" id="start">Start</button><div class="frame" id="frame">Ready.</div><button type="button" id="more">More</button><div id="grow"></div></section>
+  <section><h2>And once more</h2><div class="pic"><svg class="far" viewBox="0 0 320 220" aria-hidden="true"><rect class="r" width="320" height="220" fill="#eee"/><circle cx="60" cy="110" r="40" fill="#456"/></svg><button type="button" class="seen">Again</button></div></section>
+  <section><h2>News</h2><p id="news">First of three quotes</p></section>
+</main>
+<script>
+  document.querySelector('.reveal').classList.add('in');
+  new IntersectionObserver(([e], seen) => e.isIntersecting && (e.target.classList.add('near'), seen.disconnect())).observe(document.querySelector('.far'));
+  (function loop() { requestAnimationFrame(loop); })();
+  const c = new AudioContext(), o = c.createOscillator(); o.connect(c.destination); o.start(); o.stop(c.currentTime + .2);
+  for (const pic of document.querySelectorAll('.pic')) pic.querySelector('button').addEventListener('pointerenter', () => (pic.querySelector('.r').style.fill = '#fc9'));
+  document.querySelector('#start').addEventListener('click', () => (document.querySelector('#frame').innerHTML = 'One line<br>Two lines<br>Three lines<br>Four lines, and nobody can read this one'));
+  document.querySelector('#more').addEventListener('click', () => setInterval(() => document.querySelector('#grow').insertAdjacentHTML('beforeend', '<p style="height:220px">One more line</p>'), 300));
+</script>
+</body>
+</html>

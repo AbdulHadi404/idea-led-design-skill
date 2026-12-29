@@ -1,0 +1,14 @@
+{
+  "name": "idea-led-design-check",
+  "private": true,
+  "type": "module",
+  "description": "Measures whether a page rests, stays silent, keeps its height and works for everybody",
+  "scripts": {
+    "check": "node check.mjs",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "axe-core": "^4.10.0",
+    "playwright": "^1.50.0"
+  }
+}
